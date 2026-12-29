@@ -91,9 +91,6 @@ The project involved collaborative planning, restaurant data collection, chatbot
 
 My individual contributions focused primarily on the main chatbot workflow, database integration, and visual branding.
 
-## 📁 Project Files
-
-The exported Botpress project is included in [`project-files/`](./project-files/).
 
 ## 📌 Disclaimer
 
